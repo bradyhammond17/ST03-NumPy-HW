@@ -27,37 +27,32 @@ print(max_prod)
 
 # Step 3: Print an array containing only the production amounts that are greater than or equal to 100.
 print("----------------------------------------------- STEP THREE -----------------------------------------------")
+large_array = productionArray[productionArray >= 100]
 
-
-
-print()
+print(large_array)
 
 # Step 4: Print the total production for each oil well.
 print("----------------------------------------------- STEP FOUR -----------------------------------------------")
+sum_wells = productionArray.sum(axis=1)
 
-
-
-print()
+print(sum_wells)
 
 # Step 5: Victorino E&P pays transportation costs equal to 2% of production. Using productionArray, create a new 
 #    array containing the transportation cost for each production value. Print the array and the total cost.
 print("----------------------------------------------- STEP FIVE -----------------------------------------------")
+tran_cost = productionArray * .02
 
+print(tran_cost)
 
-
-
-
-print()
-
+tran_sum = tran_cost.sum()
+print(tran_sum)
 # Step 6: Using your transport cost array and productionArray, calculate the net production remaining after 
 #             transportation costs. Store the result in a new array and print it.
 print("----------------------------------------------- STEP SIX -----------------------------------------------")
 
+net_prod = productionArray - tran_cost
 
-
-
-
-print()
+print(net_prod)
 
 # Step 7: Print the production data (ie. the rows) only for the second and fourth oil well.
 print("----------------------------------------------- STEP SEVEN -----------------------------------------------")

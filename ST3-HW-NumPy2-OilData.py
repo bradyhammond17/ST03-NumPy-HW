@@ -1,5 +1,5 @@
 #Import module
-
+import numpy as np
 
 # This array documents the last 5 days of oil production (in thousands of barrels)
 # for each of Victorino Exploration & Production's four oil wells.
@@ -13,17 +13,17 @@ productionArray = np.array([
 
 # Step 1: Print the total oil production across all wells.
 print("----------------------------------------------- STEP ONE -----------------------------------------------")
+total_oil = productionArray.sum()
 
-
-
-print()
+print(total_oil)
 
 # Step 2: What was the smallest and largest daily production amount recorded? Print them.
 print("----------------------------------------------- STEP TWO -----------------------------------------------")
+min_prod = productionArray.min()
+max_prod = productionArray.max()
 
-
-
-print()
+print(min_prod)
+print(max_prod)
 
 # Step 3: Print an array containing only the production amounts that are greater than or equal to 100.
 print("----------------------------------------------- STEP THREE -----------------------------------------------")

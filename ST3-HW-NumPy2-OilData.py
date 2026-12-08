@@ -57,28 +57,27 @@ print(net_prod)
 # Step 7: Print the production data (ie. the rows) only for the second and fourth oil well.
 print("----------------------------------------------- STEP SEVEN -----------------------------------------------")
 
-
-
-print()
+print(productionArray[1])
+print(productionArray[3])
 
 # Step 8: Victorino E&P has brought a fifth oil well online whose production data is stored in the array newWell. 
 #             Add the new well to the original array. Print the updated productionArray.
 print("----------------------------------------------- STEP EIGHT -----------------------------------------------")
 newWell = np.array([17.89, 13.59, 107.89, 176.88, 56.78])
 
+new_array = np.append(productionArray, [newWell], axis = 0)
 
 
-
-print()
+print(new_array)
 
 # Step 9: Oil Well #3 had a sensor error and recorded its fourth day's production (200.14) incorrectly. 
 #             The amount should have been 20.14. Update the array to correct this error.
 #             Print the array before and after the update to see the change.
 print("----------------------------------------------- STEP NINE -----------------------------------------------")
 
+print(new_array)
+
+new_array[2][3] = 20.14
 
 
-
-
-
-print()
+print(new_array)

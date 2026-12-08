@@ -1,11 +1,11 @@
 #import module
-
+import numpy as np
 
 # Step 1: Create & display a 5x4 array of all 3s
 print("----------------------------------------------- STEP ONE -----------------------------------------------")
+arr1 = np.full((5,4), 3)
 
-
-print()
+print(arr1)
 
 
 # Step 2: Create & display a 1D array with a range from 0 to 95 (inclusive) where each number increases by 5

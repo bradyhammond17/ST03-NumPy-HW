@@ -10,16 +10,16 @@ print(arr1)
 
 # Step 2: Create & display a 1D array with a range from 0 to 95 (inclusive) where each number increases by 5
 print("----------------------------------------------- STEP TWO -----------------------------------------------")
+arr2 = np.arange(0, 96, 5)
 
-
-print()
+print(arr2)
 
 
 # Step 3: Change the layout of the above array to be 5x4, store it in a new array & display
 print("----------------------------------------------- STEP THREE -----------------------------------------------")
+arr3 = np.reshape(arr2,(5,4))
 
-
-print()
+print(arr3)
 
 
 # Step 4: Multiply every element of the above array by 4 and store the new values in a different array & display

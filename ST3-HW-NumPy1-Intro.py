@@ -24,30 +24,32 @@ print(arr3)
 
 # Step 4: Multiply every element of the above array by 4 and store the new values in a different array & display
 print("----------------------------------------------- STEP FOUR -----------------------------------------------")
-
-
-print()
+arr4 = arr3 * 4
+print(arr4)
 
 
 # Step 5: Multiply your array from step one by your array from step 2 and display
 print("----------------------------------------------- STEP FIVE -----------------------------------------------")
 
-
+# arr5 = np.multiply(arr1, arr2)
 
 # This errored out... why? Display the error message below, as well as a more detailed explanation.
+# print(arr5)
 
-
-print()
-
+# Traceback (most recent call last):
+#   File "c:\Users\bpham\Documents\AdvPython\ST03-NumPy-HW\ST3-HW-NumPy1-Intro.py", line 34, in <module>
+#     arr5 = np.multiply(arr1, arr2)
+# ValueError: operands could not be broadcast together with shapes (5,4) (20,) 
 
 # Step 6: Comment out your code from Step 5. Multiply your array from step 1 by your array from step 3 & display
 print("----------------------------------------------- STEP SIX -----------------------------------------------")
+arr5 = arr1 * arr3
 
-
-print()
+print(arr5)
 
 
 # This worked! Why? Explain why this worked even though the arrays originated from different shapes.
-
+#I think this worked because array 1 and 3 were the same shape (same number of rows/cols)
+#While arrays 1 and 2 were different shapes.
 
 print()
